@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuincesearchscoreAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.searchscore.name">
+        <source>Quince Search Score</source>
+        <target>Quince Search Score</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.description">
+        <source>Tracks search phrases and the products customers click after searching. Lets staff set a manual score that nudges search ranking.</source>
+        <target>Erfasst Suchbegriffe und die Produkte, die Kunden nach der Suche anklicken. Ermöglicht dem Shop-Team, eine manuelle Bewertung festzulegen, die ein Produkt in den Suchergebnissen verschiebt.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.searchscore.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.save_failed">
+        <source>Could not save the score.</source>
+        <target>Die Bewertung konnte nicht gespeichert werden.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.saved">
+        <source>Score saved.</source>
+        <target>Bewertung gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.none_selected">
+        <source>No rows were selected.</source>
+        <target>Es wurden keine Zeilen ausgewählt.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.scores_removed">
+        <source>Selected scores removed.</source>
+        <target>Ausgewählte Bewertungen entfernt.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.phrases_removed">
+        <source>Selected phrases removed.</source>
+        <target>Ausgewählte Suchbegriffe entfernt.</target>
+      </trans-unit>
+
+      <!-- Zakładki -->
+      <trans-unit id="quince.searchscore.tab_products">
+        <source>Products</source>
+        <target>Produkte</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.tab_phrases">
+        <source>Phrases</source>
+        <target>Suchbegriffe</target>
+      </trans-unit>
+
+      <!-- Filtry -->
+      <trans-unit id="quince.searchscore.search">
+        <source>Search</source>
+        <target>Suchen</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.phrase_placeholder">
+        <source>Phrase...</source>
+        <target>Suchbegriff...</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.filter">
+        <source>Filter</source>
+        <target>Filtern</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.clear">
+        <source>Clear</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.product_placeholder">
+        <source>Product name...</source>
+        <target>Produktname...</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.category">
+        <source>Category</source>
+        <target>Kategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.all_categories">
+        <source>All categories</source>
+        <target>Alle Kategorien</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.score_from">
+        <source>Score from</source>
+        <target>Bewertung von</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.score_to">
+        <source>Score to</source>
+        <target>Bewertung bis</target>
+      </trans-unit>
+
+      <!-- Tabela: liczba przed napisem -->
+      <trans-unit id="quince.searchscore.count_phrases">
+        <source>phrases</source>
+        <target>Suchbegriffe</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.count_products">
+        <source>products</source>
+        <target>Produkte</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.delete_selected">
+        <source>Delete selected</source>
+        <target>Ausgewählte löschen</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.delete_selected_scores">
+        <source>Delete selected scores</source>
+        <target>Ausgewählte Bewertungen löschen</target>
+      </trans-unit>
+
+      <!-- Tabela: kolumny -->
+      <trans-unit id="quince.searchscore.col_phrase">
+        <source>Phrase</source>
+        <target>Suchbegriff</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.col_count">
+        <source>Count</source>
+        <target>Anzahl</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.col_last">
+        <source>Last searched</source>
+        <target>Zuletzt gesucht</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.col_product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.col_score">
+        <source>Score</source>
+        <target>Bewertung</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.save">
+        <source>Save</source>
+        <target>Speichern</target>
+      </trans-unit>
+
+      <!-- Stopka tabeli -->
+      <trans-unit id="quince.searchscore.empty">
+        <source>No data found.</source>
+        <target>Keine Daten gefunden.</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.pager">
+        <source>Page %page% of %total%, %count% results</source>
+        <target>Seite %page% von %total%, Ergebnisse: %count%</target>
+      </trans-unit>
+      <trans-unit id="quince.searchscore.per_page">
+        <source>Show</source>
+        <target>Anzeigen</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
